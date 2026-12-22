@@ -1,0 +1,39 @@
+{
+ "name": "살림책",
+ "short_name": "살림책",
+ "description": "처음 배우는 집안일",
+ "lang": "ko",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#EFEEE6",
+ "theme_color": "#2C464C",
+ "icons": [
+  {
+   "src": "/assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "지금 급해요",
+   "url": "/urgent.html"
+  },
+  {
+   "name": "오늘 할 일",
+   "url": "/today.html"
+  }
+ ]
+}
